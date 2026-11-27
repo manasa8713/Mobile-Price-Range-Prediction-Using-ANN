@@ -13,17 +13,6 @@ Problem Statement
 
 To develop and evaluate a classification model that predicts the price range of a mobile phone using its technical features and specifications.
 
-The target variable price_range consists of four classes:
-
-0 – Low cost
-
-1 – Medium cost
-
-2 – High cost
-
-3 – Very high cost
-
-Project Objectives
 
 Understand and analyse the mobile phone dataset.
 
